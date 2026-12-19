@@ -1,48 +1,37 @@
-body {
-  margin: 0;
-  background-color: black;
-}
-
-#headliner {
-  font-size: clamp(28px, 5vw, 50px);
-  margin: 0 0 1px 0;
+ #headliner { 
+    font-size:50px;
+  margin:-12px -12px 1px -12px;
   min-height: 120px;
   padding: 24px;
   display: flex;
   align-items: center;
-  justify-content: center;
-  text-align: center;
-  border: 5px solid black;
+ justify-content: center;
+  text-align: center c;
+  border-color:black;
+  border-style:solid;
+  border-width: 5px;
+  
   color: #B59EF0;
-  background-image:
-    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
-    url("3dixjdrc3atf1.png?v=2");
+  background-image:url("3dixjdrc3atf1.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
 }
-
-#sidebar {
-  width: 240px;
-  max-width: 100%;
-  box-sizing: border-box;
-  margin: 3px 0 40px 0;
-  padding: 20px;
-  min-height: 60vh;
-  color: white;
-  background-color: #04041C;
+#footer{
+    margin:0px -12px -12px -12px;
+    padding:70px 10px 80px 40px;
+    font-size:20px;
+    background-color:black;
+    color:rgb(65, 64, 64);
+    text-align:center bottom;
 }
-
-p.sidebarp {
-  color: #B59EF0;
+#sidebar{
+    margin:3px 1200px 100px -12px;
+    padding:20px 20px 3000px 20px;
+    color:white;
+    background-color:#04041C;
 }
-
-#footer {
-  margin: 0;
-  padding: 70px 24px 80px 24px;
-  font-size: 20px;
-  background-color: black;
-  color: rgb(65, 64, 64);
-  text-align: center;
+p.sidebarp{
+    color:#B59EF0;
 }
 
