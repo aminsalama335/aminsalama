@@ -1,2 +1,0 @@
-# aminsalama
-tuff
